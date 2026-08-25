@@ -113,7 +113,7 @@ Pre-built tarball releases are compiled on Ubuntu 22.04 and 24.04. These may als
 ```
 
 {: .important }
-> If none of the pre-built releases work for your distribution, you can [build RimSort from source or run it from the Python interpreter](../development-guide/development-setup).
+> If none of the pre-built releases work for your distribution, you can [build RimSort from source or run it from the Python interpreter](../development-guide/development-setup.md).
 
 <img alt="Linuxpreview" src="https://github.com/RimSort/RimSort/assets/102756485/d26577e4-d488-406b-b9a2-dc2eeea8de25">
 
@@ -241,7 +241,7 @@ QT_QPA_PLATFORM=xcb ./RimSort-*.AppImage
 ### Troubleshooting
 
 **glibc version mismatch:**
-The pre-built tarball releases are linked against Ubuntu's glibc. If your distribution ships an older glibc, you may see errors like `GLIBC_2.xx not found`. Use the AppImage instead, or [build from source](../development-guide/development-setup).
+The pre-built tarball releases are linked against Ubuntu's glibc. If your distribution ships an older glibc, you may see errors like `GLIBC_2.xx not found`. Use the AppImage instead, or [build from source](../development-guide/development-setup.md).
 
 **AppImage won't start (FUSE error):**
 Install `fuse2` or `libfuse2` from your package manager. Alternatively, run with `--appimage-extract-and-run` to bypass the FUSE requirement.
@@ -256,7 +256,7 @@ Ensure Steam is running before launching RimSort. The Steamworks API requires an
 If RimSort can't find your mods or config, double-check which Steam installation method you're using (native, Flatpak, or Snap) and set the paths manually in RimSort's settings. See the [path tables above](#rimworld-paths-on-linux).
 
 **Last resort — run from source:**
-If no pre-built release works for your setup, you can always run RimSort directly from the Python source. See the [Development Setup guide](../development-guide/development-setup) for instructions.
+If no pre-built release works for your setup, you can always run RimSort directly from the Python source. See the [Development Setup guide](../development-guide/development-setup.md) for instructions.
 
 [Releases]: https://github.com/RimSort/RimSort/releases
 [Stable Release]: https://github.com/RimSort/RimSort/releases/latest

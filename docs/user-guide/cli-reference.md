@@ -70,7 +70,7 @@ Required
 {: .label .label-red }
 
 {: .important }
-For detailed instructions on obtaining your Steam WebAPI key, see the [DB Builder guide](db-builder#how-to-obtain-your-steam-webapi-key-for-use-with-with-db-builder-dynamicquery).
+For detailed instructions on obtaining your Steam WebAPI key, see the [DB Builder guide](db-builder.md#how-to-obtain-your-steam-webapi-key-for-use-with-with-db-builder-dynamicquery).
 
 {: .warning}
 You need to own RimWorld on Steam for this to work. You may also need to have spent at least $5 USD on your Steam account to have general access to the Steam WebAPI to utilize Steamworks API (for DLC dependency data).

@@ -55,7 +55,7 @@ RimSort 会提示你配置游戏路径并安装 SteamCMD。它可能还会询问
 ## 外部元数据
 
 {: .note}
-> RimSort 发布版本不包含这些额外的外部元数据。有关可选（但强烈推荐）外部元数据库的信息，及其获取方式，请参阅 [数据库](../user-guide/databases.zh-cn)。
+> RimSort 发布版本不包含这些额外的外部元数据。有关可选（但强烈推荐）外部元数据库的信息，及其获取方式，请参阅 [数据库](../user-guide/databases.zh-cn.md)。
 
 RimSort 利用外部元数据来增强其功能，它们提供了已下载 Mod 的 `About.xml` 文件所含信息之外的附加数据。RimSort 中的外部元数据是用户可扩展的，可共享的。
 
@@ -68,7 +68,7 @@ Steam 创意工坊元数据
 
   包含从 Steam WebAPI 和 Steamworks API 获取的元数据，使用 Paladin RimPy Mod 管理器的数据库 db.json 定义的结构
 
-  要自行构建 Steam 创意工坊数据库，请使用 [Steam 数据库构建器](../user-guide/db-builder.zh-cn).
+  要自行构建 Steam 创意工坊数据库，请使用 [Steam 数据库构建器](../user-guide/db-builder.zh-cn.md).
   > 为什么需要这个？
   
   - 获取 Steam 上可用的依赖元数据 - Mod 开发者会在 Steam 上列出依赖的 DLC 和其他依赖 Mod
@@ -89,7 +89,7 @@ Steam 创意工坊元数据
   这两个数据库都采用与 Paladin RimPy Mod 管理器的社区规则数据库（communityRules.json）兼容的格式。
 
   {: .note}
-  > 虽然你可以直接修改这些纯文本格式的数据库，但建议使用 RimSort 内置的 [规则编辑器](../user-guide/rule-editor.zh-cn) 来编辑其中定义的规则。
+  > 虽然你可以直接修改这些纯文本格式的数据库，但建议使用 RimSort 内置的 [规则编辑器](../user-guide/rule-editor.zh-cn.md) 来编辑其中定义的规则。
 
   > 为什么需要这个？
 
@@ -107,4 +107,4 @@ Steam 创意工坊元数据
         - Universum、Vanilla Expanded Framework、XMLExtensions 等
       - RimSort 会标记带有此规则的 Mod，当检测到这些框架模组未被其他 Mod 依赖时发出警告。毕竟单独使用框架 Mod 没有意义！
 
-  有关使用规则编辑器创建和管理这些规则的详细说明，包括如何为特定 Mod 添加自定义加载顺序规则，请参阅 [规则编辑器](../user-guide/rule-editor.zh-cn) 页面。
+  有关使用规则编辑器创建和管理这些规则的详细说明，包括如何为特定 Mod 添加自定义加载顺序规则，请参阅 [规则编辑器](../user-guide/rule-editor.zh-cn.md) 页面。

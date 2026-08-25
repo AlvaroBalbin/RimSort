@@ -170,4 +170,4 @@ Use the search bar above the mods list to quickly find specific mods by name. Th
 
 ## Related Topics
 
-- [Databases](../user-guide/databases): Learn about the Community Rules and User Rules databases
+- [Databases](../user-guide/databases.md): Learn about the Community Rules and User Rules databases
